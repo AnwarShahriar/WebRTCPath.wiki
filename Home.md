@@ -4,3 +4,4 @@
 4. [First Project Run (Android apprtc demo)](https://github.com/AnwarShahriar/WebRTCPath/wiki/First-Project-Run-(apprtc-demo))
 5. Watch an introductory video course. My recommendation is [WebRTC Fundamentals](https://app.pluralsight.com/library/courses/webrtc-fundamentals/table-of-contents)
 6. A great collection of WebRTC resources can be found in [this link](https://www.html5rocks.com/en/tutorials/webrtc/basics/).
+7. If you want to know more about TURN servers, then there's nothing better than [this document](http://www.ietf.org/rfc/rfc5766.txt)
